@@ -6,7 +6,7 @@
     "expires": null,
     "active": false,
     "source": "https://apextraderfunding.com/coupon-code/",
-    "updatedAt": "2026-12-24T11:50:16.862Z"
+    "updatedAt": "2026-12-24T18:09:40.100Z"
   },
   {
     "firm": "Tradeify",
@@ -15,16 +15,16 @@
     "expires": "31 DECEMBER",
     "active": true,
     "source": "https://tradeify.co/",
-    "updatedAt": "2026-12-24T11:50:17.050Z"
+    "updatedAt": "2026-12-24T18:09:40.261Z"
   },
   {
     "firm": "Take Profit Trader",
-    "deal": "40% OFF",
-    "code": "NOFEE40",
+    "deal": "Check site for latest promo",
+    "code": null,
     "expires": null,
     "active": true,
     "source": "https://takeprofittrader.com/",
-    "updatedAt": "2026-12-24T11:50:17.471Z"
+    "updatedAt": "2026-12-24T18:09:40.609Z"
   },
   {
     "firm": "My Funded Futures",
@@ -33,7 +33,7 @@
     "expires": null,
     "active": true,
     "source": "https://myfundedfutures.com/coupons",
-    "updatedAt": "2026-12-24T11:50:17.944Z"
+    "updatedAt": "2026-12-24T18:09:41.095Z"
   },
   {
     "firm": "Lucid Trading",
@@ -42,7 +42,7 @@
     "expires": null,
     "active": true,
     "source": "https://lucidtrading.com/",
-    "updatedAt": "2026-12-24T11:50:18.143Z"
+    "updatedAt": "2026-12-24T18:09:41.284Z"
   },
   {
     "firm": "Bulenox",
@@ -51,7 +51,7 @@
     "expires": null,
     "active": true,
     "source": "https://bulenox.com/",
-    "updatedAt": "2026-12-24T11:50:18.347Z"
+    "updatedAt": "2026-12-24T18:09:41.571Z"
   },
   {
     "firm": "FundedNext Futures",
@@ -60,6 +60,6 @@
     "expires": null,
     "active": false,
     "source": "https://propfirmmatch.com/futures/offers/fnfutures-match",
-    "updatedAt": "2026-12-24T11:50:18.743Z"
+    "updatedAt": "2026-12-24T18:09:43.028Z"
   }
 ]
